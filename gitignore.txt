@@ -1,0 +1,14 @@
+*.o
+lex.yy.c
+*.tab.c
+*.tab.h
+symtab
+lexer
+art_expr
+valvar
+control
+calc
+tac
+typecheck
+optimize
+backend
